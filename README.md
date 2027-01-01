@@ -33,3 +33,7 @@ Opening this repo in Claude Code wakes the citizen — its `字.md` embodies gra
 - **grief** — its twin, the same look cast toward what is gone instead of what remains.
 - **joy** — what gratitude protects from curdling into entitlement.
 - **beauty** — the SOUL-tier kin gratitude lives closest to; seeing-as-given is the most beautiful seeing there is.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
